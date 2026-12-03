@@ -1,5 +1,16 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Building web projects using React, improving problem-solving skills, and preparing for placements.<br><br>👯 I’m looking to collaborate on<br>Open-source projects, beginner-friendly React apps, and real-world problem-solving projects.<br><br>🤝 I’m looking for help with<br>Data Structures & Algorithms, system design basics, and improving coding consistency.<br><br>🌱 I’m currently learning<br>React.js, JavaScript (advanced concepts), and Data Structures & Algorithms.<br><br>💬 Ask me about<br>Web development, React basics, college coding journey, and beginner coding guidance.<br><br>⚡ Fun fact<br>I believe learning by building and real experiences matters more than just theory.
+# 👋 About Me:
+
+🔭 I’m currently working on<br>Building web applications using React.js, exploring real-world projects, and improving my problem-solving skills.<br><br>
+
+👯 I’m looking to collaborate on<br>Open-source projects, full-stack web applications, and real-world development projects.<br><br>
+
+🤝 I’m looking for opportunities<br>Actively seeking Software Developer / Software Engineer Internships and Full-Time Job Opportunities where I can apply my skills, learn, and contribute to real-world projects.<br><br>
+
+🌱 I’m currently learning<br>React.js, Advanced JavaScript, Data Structures & Algorithms, and core computer science concepts.<br><br>
+
+💬 Ask me about<br>C++, DSA, JavaScript, React.js, Node.js, and Full-Stack Web Development.<br><br>
+
+⚡ Fun fact<br>I believe in learning by building, solving real-world problems, and gaining hands-on experience.
 
 
 ## 🌐 Socials:
